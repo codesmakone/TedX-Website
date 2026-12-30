@@ -56,7 +56,11 @@ export default function SpeakerSection() {
           <b>SPEAKERS</b>
         </h1>
       
-      <div className="grid grid-cols-2 mx-10 gap-y-[50px] md:gap-y-20 lg:gap-y-20 md:grid-cols-2 lg:grid-cols-3 xl:gap-y-[70px] xl:mx-[100px]">
+      <p className="text-sm text-gray-500 mt-2">
+        To Be Announced
+      </p>
+
+      {/* <div className="grid grid-cols-2 mx-10 gap-y-[50px] md:gap-y-20 lg:gap-y-20 md:grid-cols-2 lg:grid-cols-3 xl:gap-y-[70px] xl:mx-[100px]">
         <FlipImage front={bagusde} back={bagusde_desc}/>
         <FlipImage front={anton} back={anton_desc}/>
         <FlipImage front={irawati} back={irawati_desc}/>
@@ -65,7 +69,7 @@ export default function SpeakerSection() {
         <FlipImage front={nicole} back={nicole_desc}/>
         <FlipImage front={betha} back={betha_desc}/>
         <FlipImage front={gisella} back={gisella_desc}/>
-      </div>
+      </div> */}
 
       </div>
 
